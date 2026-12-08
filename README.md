@@ -4,6 +4,10 @@
 `devops-terraform-lab`, защиту ветки `main`, приглашение проверяющего и webhook.
 Для запуска требуются Terraform 1.6 или новее и учётная запись GitHub.
 
+Webhook подписан на `issues` и `pull_request`. В итоговой конфигурации он отключён
+через `active = false` после проверки доставки. Для повторения этой проверки в
+учебном репозитории сначала установите `active = true`, проверьте и примените план.
+
 ## Запуск
 
 1. Выполните `umask 077` и `cp terraform.tfvars.example terraform.tfvars`.
